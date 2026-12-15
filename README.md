@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/1992-find-all-groups-of-farmland) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Hash Table
 |  |
@@ -17,4 +18,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/1992-find-all-groups-of-farmland) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
