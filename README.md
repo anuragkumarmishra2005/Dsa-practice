@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0784-letter-case-permutation](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/0784-letter-case-permutation) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Array
 |  |
@@ -30,4 +31,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/1992-find-all-groups-of-farmland) |
+## Backtracking
+|  |
+| ------- |
+| [0784-letter-case-permutation](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/0784-letter-case-permutation) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0784-letter-case-permutation](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/0784-letter-case-permutation) |
 <!---LeetCode Topics End-->
