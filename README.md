@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0216-combination-sum-iii](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/0216-combination-sum-iii) |
 | [1992-find-all-groups-of-farmland](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/1992-find-all-groups-of-farmland) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Hash Table
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0216-combination-sum-iii](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/0216-combination-sum-iii) |
 | [0784-letter-case-permutation](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/0784-letter-case-permutation) |
 ## Bit Manipulation
 |  |
