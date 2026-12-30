@@ -5,16 +5,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0784-letter-case-permutation](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/0784-letter-case-permutation) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Array
 |  |
 | ------- |
 | [0216-combination-sum-iii](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/0216-combination-sum-iii) |
 | [1992-find-all-groups-of-farmland](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Hash Table
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Sorting
 |  |
@@ -41,4 +44,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0784-letter-case-permutation](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/0784-letter-case-permutation) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anuragkumarmishra2005/Dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
